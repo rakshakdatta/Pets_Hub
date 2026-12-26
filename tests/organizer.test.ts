@@ -1,0 +1,8 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { stockEstimate, numberValue, observedAt, productUrl, csvCell } from "../src/lib/organizer-validation.ts";
+import { inspectAsset } from "../src/lib/assets.ts";
+test("stock estimates use a supplied rate and India calendar date", () => { assert.deepEqual(stockEstimate(600, 200, 3, new Date("2026-12-31T20:00Z")), { days: 3, runOutDate: "2027-01-04", low: true }); assert.equal(stockEstimate(50, 200).days, 0); assert.equal(stockEstimate(600, null).runOutDate, null); });
+test("actual quantities and observation times reject guesses and future values", () => { assert.throws(() => numberValue(-1, "amount")); assert.throws(() => numberValue("1.001", "amount")); assert.throws(() => observedAt("2027-01-01T10:00", new Date("2026-01-01Z"))); assert.equal(observedAt("2026-01-01T08:30", new Date("2026-01-02Z")).toISOString(), "2026-01-01T03:00:00.000Z"); });
+test("shopping links and CSV exports do not execute user input", () => { assert.throws(() => productUrl("javascript:alert(1)")); assert.throws(() => productUrl("https://user:pass@example.com")); assert.equal(productUrl("https://www.amazon.in/s?k=dog"), "https://www.amazon.in/s?k=dog"); assert.ok(csvCell("=HYPERLINK(1)").startsWith('"\'')); });
+test("uploads reject executable content, invalid encoding and wrong type", () => { assert.throws(() => inspectAsset(Buffer.from("<svg onload=alert(1)>").toString("base64"), true)); assert.throws(() => inspectAsset("!!!!", false)); assert.throws(() => inspectAsset(Buffer.from("%PDF-1.7 test").toString("base64"), true)); assert.equal(inspectAsset(Buffer.from("%PDF-1.7 test").toString("base64"), false).mime, "application/pdf"); });

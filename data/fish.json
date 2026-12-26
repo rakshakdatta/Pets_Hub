@@ -1,0 +1,157 @@
+[
+  {
+    "species": "FISH",
+    "name": "Goldfish",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Species compatibility and adult size matter when selecting tank companions.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "scientificName": "Carassius auratus",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Guppy",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Species compatibility and adult size matter when selecting tank companions.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "scientificName": "Poecilia reticulata",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Betta",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Neon tetra",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Molly",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Platy",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Swordtail",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Angelfish",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "FISH",
+    "name": "Zebra danio",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact fish species; remove uneaten food to protect water quality.",
+      "unsafeFoods": "Do not use human leftovers or feed intended for an unrelated animal species.",
+      "housing": "Use a suitable aquarium and filtration; check water quality and species-specific water requirements.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/fish"
+      ],
+      "photo": null
+    }
+  }
+]

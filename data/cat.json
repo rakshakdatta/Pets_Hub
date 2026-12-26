@@ -1,0 +1,290 @@
+[
+  {
+    "species": "CAT",
+    "name": "Indian domestic cat",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual cats vary. Offer hiding places and let the cat choose when to interact.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Mixed-breed domestic cat",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual cats vary. Offer hiding places and let the cat choose when to interact.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Persian",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Siamese",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "British Shorthair",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Maine Coon",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Ragdoll",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Bengal",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Russian Blue",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Scottish Fold",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "American Shorthair",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Abyssinian",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Birman",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Sphynx",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Himalayan",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "CAT",
+    "name": "Burmese",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete cat food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide resting and hiding places, scratching surfaces, play and a clean litter area.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/cats",
+        "https://www.bluecross.org.uk/advice/cat"
+      ],
+      "photo": null
+    }
+  }
+]

@@ -1,0 +1,205 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+enum Species {
+  DOG
+  CAT
+  BIRD
+  FISH
+  HAMSTER
+  RABBIT
+}
+enum TaskType {
+  CARE
+  VACCINE
+}
+enum ReminderStatus {
+  QUEUED
+  DELIVERED
+}
+model User {
+  id           String   @id @default(cuid())
+  name         String   @db.VarChar(80)
+  email        String   @unique @db.VarChar(254)
+  passwordHash String   @map("password_hash") @db.VarChar(255)
+  createdAt    DateTime @default(now()) @map("created_at")
+  pets         Pet[]
+  @@map("users")
+}
+model Breed {
+  id         String  @id @default(cuid())
+  species    Species
+  name       String  @db.VarChar(160)
+  source     String  @db.VarChar(255)
+  externalId String? @map("external_id") @db.VarChar(100)
+  traits     Json
+  pets       Pet[]
+  @@unique([species, name])
+  @@index([species])
+  @@map("breeds")
+}
+model Pet {
+  id        String     @id @default(cuid())
+  userId    String     @map("user_id")
+  species   Species
+  breedId   String?    @map("breed_id")
+  customBreed String?  @map("custom_breed") @db.VarChar(160)
+  dietPlan  Json?      @map("diet_plan")
+  photoId   String?    @map("photo_id")
+  allergies String?    @db.VarChar(2000)
+  usualVet  String?    @map("usual_vet") @db.VarChar(160)
+  vetPhone  String?    @map("vet_phone") @db.VarChar(40)
+  emergencyName String? @map("emergency_name") @db.VarChar(160)
+  emergencyPhone String? @map("emergency_phone") @db.VarChar(40)
+  lifeStage String?    @map("life_stage") @db.VarChar(20)
+  sizeLabel String?    @map("size_label") @db.VarChar(20)
+  measurements String? @db.VarChar(500)
+  name      String     @db.VarChar(80)
+  birthDate DateTime?  @map("birth_date") @db.Date
+  notes     String?    @db.VarChar(1000)
+  createdAt DateTime   @default(now()) @map("created_at")
+  user      User       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  breed     Breed?     @relation(fields: [breedId], references: [id], onDelete: SetNull)
+  tasks     CareTask[]
+  activities ActivityLog[]
+  stock FoodStock[]
+  records HealthRecord[]
+  assets PetAsset[]
+  favourites FavouriteProduct[]
+  @@index([userId])
+  @@map("pets")
+}
+model CareTask {
+  id              String       @id @default(cuid())
+  petId           String       @map("pet_id")
+  type            TaskType     @default(CARE)
+  title           String       @db.VarChar(160)
+  dueDate         DateTime?    @map("due_date") @db.Date
+  dueTime         String?      @map("due_time") @db.VarChar(5)
+  planKey         String?      @map("plan_key") @db.VarChar(100)
+  repeatEveryDays Int?         @map("repeat_every_days")
+  isCore          Boolean      @default(false) @map("is_core")
+  completedAt     DateTime?    @map("completed_at")
+  skippedAt       DateTime?    @map("skipped_at")
+  source          String?      @db.VarChar(500)
+  vetConfirmed    Boolean      @default(false) @map("vet_confirmed")
+  notes           String?      @db.VarChar(1000)
+  previousTaskId  String?      @unique @map("previous_task_id")
+  createdAt       DateTime     @default(now()) @map("created_at")
+  pet             Pet          @relation(fields: [petId], references: [id], onDelete: Cascade)
+  reminder        ReminderLog?
+  activity        ActivityLog?
+  @@index([petId, completedAt, dueDate])
+  @@index([petId, planKey, completedAt])
+  @@index([completedAt, dueDate])
+  @@map("care_tasks")
+}
+model ReminderLog {
+  id          String         @id @default(cuid())
+  careTaskId  String         @unique @map("care_task_id")
+  queuedAt    DateTime       @default(now()) @map("queued_at")
+  deliveredAt DateTime?     @map("delivered_at")
+  readAt      DateTime?     @map("read_at")
+  status      ReminderStatus @default(QUEUED)
+  task        CareTask       @relation(fields: [careTaskId], references: [id], onDelete: Cascade)
+  @@index([status, queuedAt])
+  @@map("reminder_log")
+}
+model ApiCache {
+  key       String   @id @db.VarChar(191)
+  data      Json
+  expiresAt DateTime @map("expires_at")
+  fetchedAt DateTime @default(now()) @map("fetched_at")
+  @@map("api_cache")
+}
+model RateBucket {
+  key           String   @id @db.VarChar(191)
+  nextAllowedAt DateTime @map("next_allowed_at")
+  @@map("rate_buckets")
+}
+enum ActivityKind {
+  FOOD
+  WATER
+  CARE
+  WEIGHT
+  WALK
+  NOTE
+}
+model ActivityLog {
+  id String @id @default(cuid())
+  petId String @map("pet_id")
+  taskId String? @unique @map("task_id")
+  stockId String? @map("stock_id")
+  kind ActivityKind
+  title String @db.VarChar(160)
+  status String @default("DONE") @db.VarChar(10)
+  quantity Decimal? @db.Decimal(12, 2)
+  unit String? @db.VarChar(10)
+  happenedAt DateTime @default(now()) @map("happened_at")
+  notes String? @db.VarChar(2000)
+  pet Pet @relation(fields: [petId], references: [id], onDelete: Cascade)
+  task CareTask? @relation(fields: [taskId], references: [id], onDelete: SetNull)
+  stock FoodStock? @relation(fields: [stockId], references: [id], onDelete: SetNull)
+  @@index([petId, happenedAt])
+  @@map("activity_log")
+}
+model FoodStock {
+  id String @id @default(cuid())
+  petId String @map("pet_id")
+  name String @db.VarChar(160)
+  remainingGrams Decimal @map("remaining_grams") @db.Decimal(12, 2)
+  dailyGrams Decimal? @map("daily_grams") @db.Decimal(12, 2)
+  lowDays Int @default(3) @map("low_days")
+  expiresOn DateTime? @map("expires_on") @db.Date
+  notes String? @db.VarChar(1000)
+  createdAt DateTime @default(now()) @map("created_at")
+  pet Pet @relation(fields: [petId], references: [id], onDelete: Cascade)
+  activities ActivityLog[]
+  @@index([petId])
+  @@map("food_stock")
+}
+model HealthRecord {
+  id String @id @default(cuid())
+  petId String @map("pet_id")
+  type String @db.VarChar(20)
+  title String @db.VarChar(160)
+  recordDate DateTime @map("record_date") @db.Date
+  vetName String? @map("vet_name") @db.VarChar(160)
+  notes String? @db.VarChar(2000)
+  source String? @db.VarChar(500)
+  pet Pet @relation(fields: [petId], references: [id], onDelete: Cascade)
+  assets PetAsset[]
+  @@index([petId, recordDate])
+  @@map("health_records")
+}
+model PetAsset {
+  id String @id @default(cuid())
+  petId String @map("pet_id")
+  recordId String? @map("record_id")
+  kind String @db.VarChar(10)
+  name String @db.VarChar(160)
+  mime String @db.VarChar(80)
+  bytes Bytes @db.LongBlob
+  size Int
+  createdAt DateTime @default(now()) @map("created_at")
+  pet Pet @relation(fields: [petId], references: [id], onDelete: Cascade)
+  record HealthRecord? @relation(fields: [recordId], references: [id], onDelete: Cascade)
+  @@index([petId])
+  @@map("pet_assets")
+}
+model FavouriteProduct {
+  id String @id @default(cuid())
+  petId String @map("pet_id")
+  name String @db.VarChar(160)
+  category String @db.VarChar(80)
+  url String @db.VarChar(2000)
+  notes String? @db.VarChar(1000)
+  createdAt DateTime @default(now()) @map("created_at")
+  pet Pet @relation(fields: [petId], references: [id], onDelete: Cascade)
+  @@index([petId])
+  @@map("favourite_products")
+}

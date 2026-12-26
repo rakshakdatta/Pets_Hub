@@ -1,0 +1,166 @@
+[
+  {
+    "species": "RABBIT",
+    "name": "Domestic rabbit",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Rabbits need gentle interaction, hiding places and opportunities to explore.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "scientificName": "Oryctolagus cuniculus",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "Mixed-breed rabbit",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Rabbits need gentle interaction, hiding places and opportunities to explore.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "scientificName": "Oryctolagus cuniculus",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "New Zealand rabbit",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "Dutch rabbit",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "Lionhead rabbit",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "Angora rabbit",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "Mini Rex rabbit",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "Flemish Giant rabbit",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "RABBIT",
+    "name": "Holland Lop rabbit",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Base the diet on suitable hay and grass, with rabbit-specific pellets and suitable greens.",
+      "unsafeFoods": "Avoid muesli-style mixes and unknown plants; ask a vet about safe foods.",
+      "housing": "Provide room to move, hide, chew and explore; remove wires and toxic plants. Plan suitable companionship.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/diet",
+        "https://www.rspca.org.uk/adviceandwelfare/pets/rabbits/environment"
+      ],
+      "photo": null
+    }
+  }
+]

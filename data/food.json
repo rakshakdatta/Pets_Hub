@@ -1,0 +1,38 @@
+[
+  {
+    "species": "DOG",
+    "title": "Complete dog food",
+    "query": "complete dog food India",
+    "note": "Compare the life-stage label and ingredients; this is a shopping category, not a prescribed diet."
+  },
+  {
+    "species": "CAT",
+    "title": "Complete cat food",
+    "query": "complete cat food India",
+    "note": "Choose a cat-specific product and check its life-stage label."
+  },
+  {
+    "species": "BIRD",
+    "title": "Species-specific bird food",
+    "query": "budgie cockatiel complete food India",
+    "note": "Match the product to your bird species; bird feeds are not interchangeable."
+  },
+  {
+    "species": "FISH",
+    "title": "Species-specific fish feed",
+    "query": "goldfish guppy fish food India",
+    "note": "Check the label for your fish species and feeding method."
+  },
+  {
+    "species": "HAMSTER",
+    "title": "Hamster food mix",
+    "query": "hamster complete food India",
+    "note": "Look for a hamster-specific balanced food product."
+  },
+  {
+    "species": "RABBIT",
+    "title": "Feeding hay and rabbit pellets",
+    "query": "rabbit feeding hay pellets India",
+    "note": "Compare feeding hay and rabbit-specific pellets, not muesli-style mixes."
+  }
+]

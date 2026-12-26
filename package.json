@@ -1,0 +1,47 @@
+{
+  "name": "pets-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0 <23 || >=24.0.0" },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "prisma generate && next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "node --env-file=.env --experimental-strip-types prisma/seed.ts",
+    "worker": "node --env-file=.env --experimental-strip-types scripts/worker.ts",
+    "worker:preview": "node --env-file=.env --experimental-strip-types scripts/worker.ts --preview",
+    "backend": "node --env-file=.env --experimental-strip-types scripts/backend.ts",
+    "setup": "node scripts/local.mjs setup",
+    "local": "node scripts/local.mjs start",
+    "db:start": "node scripts/local.mjs database",
+    "test:integration": "node --env-file=.env --experimental-strip-types --test tests/integration/*.test.ts"
+    ,"test:http": "node --env-file=.env --experimental-strip-types tests/http/smoke.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "bcrypt": "^6.0.0",
+    "leaflet": "^1.9.4",
+    "next": "16.5.3",
+    "next-auth": "5.0.0-beta.32",
+    "node-cron": "^4.2.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "@types/bcrypt": "^6.0.0",
+    "@types/leaflet": "^1.9.21",
+    "@types/node": "^22.19.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "prisma": "6.19.3",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^5.9.3"
+  },
+  "overrides": { "effect": "^3.22.6", "deepmerge-ts": "^8.0.3" }
+}

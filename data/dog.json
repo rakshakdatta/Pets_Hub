@@ -1,0 +1,470 @@
+[
+  {
+    "species": "DOG",
+    "name": "Indian Pariah dog (Indie)",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual dogs vary. Learn your dog's preferences through gentle interaction.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Mixed-breed dog",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual dogs vary. Learn your dog's preferences through gentle interaction.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Labrador Retriever",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Golden Retriever",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "German Shepherd",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Pug",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Beagle",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Shih Tzu",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Pomeranian",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Indian Spitz",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Dachshund",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Rottweiler",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Doberman Pinscher",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Siberian Husky",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Boxer",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Dalmatian",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Chihuahua",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Great Dane",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Cocker Spaniel",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "French Bulldog",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Lhasa Apso",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Maltese",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Rajapalayam",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Chippiparai",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Kanni",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "DOG",
+    "name": "Mudhol Hound",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Choose complete dog food labelled for the appropriate life stage; keep drinking water available.",
+      "unsafeFoods": "Keep human snacks and unknown foods out of reach; check food safety with your vet.",
+      "housing": "Provide a comfortable resting space, exercise, enrichment and protection from extreme weather.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/dogs",
+        "https://www.bluecross.org.uk/advice/dog"
+      ],
+      "photo": null
+    }
+  }
+]

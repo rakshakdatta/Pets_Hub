@@ -1,0 +1,88 @@
+[
+  {
+    "species": "HAMSTER",
+    "name": "Syrian hamster",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Usually active in the evening and at night; avoid disturbing a sleeping hamster.",
+      "diet": "Use a hamster-specific balanced food mix and fresh drinking water.",
+      "unsafeFoods": "Do not offer unfamiliar foods until hamster suitability is verified; remove spoiled food.",
+      "housing": "Provide a secure enclosure with deep bedding, hiding places and an appropriate exercise wheel. Syrian hamsters live alone.",
+      "scientificName": "Mesocricetus auratus",
+      "references": [
+        "https://www.bluecross.org.uk/advice/hamster/hamster-care"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "HAMSTER",
+    "name": "Roborovski dwarf hamster",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use a hamster-specific balanced food mix and fresh drinking water.",
+      "unsafeFoods": "Do not offer unfamiliar foods until hamster suitability is verified; remove spoiled food.",
+      "housing": "Provide a secure enclosure with deep bedding, hiding places and an appropriate exercise wheel. Syrian hamsters live alone.",
+      "references": [
+        "https://www.bluecross.org.uk/advice/hamster/hamster-care"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "HAMSTER",
+    "name": "Campbell dwarf hamster",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use a hamster-specific balanced food mix and fresh drinking water.",
+      "unsafeFoods": "Do not offer unfamiliar foods until hamster suitability is verified; remove spoiled food.",
+      "housing": "Provide a secure enclosure with deep bedding, hiding places and an appropriate exercise wheel. Syrian hamsters live alone.",
+      "references": [
+        "https://www.bluecross.org.uk/advice/hamster/hamster-care"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "HAMSTER",
+    "name": "Winter white dwarf hamster",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use a hamster-specific balanced food mix and fresh drinking water.",
+      "unsafeFoods": "Do not offer unfamiliar foods until hamster suitability is verified; remove spoiled food.",
+      "housing": "Provide a secure enclosure with deep bedding, hiding places and an appropriate exercise wheel. Syrian hamsters live alone.",
+      "references": [
+        "https://www.bluecross.org.uk/advice/hamster/hamster-care"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "HAMSTER",
+    "name": "Chinese hamster",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use a hamster-specific balanced food mix and fresh drinking water.",
+      "unsafeFoods": "Do not offer unfamiliar foods until hamster suitability is verified; remove spoiled food.",
+      "housing": "Provide a secure enclosure with deep bedding, hiding places and an appropriate exercise wheel. Syrian hamsters live alone.",
+      "references": [
+        "https://www.bluecross.org.uk/advice/hamster/hamster-care"
+      ],
+      "photo": null
+    }
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "species": "BIRD",
+    "name": "Budgerigar",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Varies by species and individual; learn the bird's normal behaviour.",
+      "diet": "Use food intended for the exact bird species. Seed alone may not meet every species' needs.",
+      "unsafeFoods": "Do not offer an unfamiliar food until its suitability for this bird species is verified.",
+      "housing": "Provide a secure, enriched enclosure with suitable perches and space to move. Keep away from fumes.",
+      "scientificName": "Melopsittacus undulatus",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "BIRD",
+    "name": "Cockatiel",
+    "source": "Hand-written starter care; see references",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Varies by species and individual; learn the bird's normal behaviour.",
+      "diet": "Use food intended for the exact bird species. Seed alone may not meet every species' needs.",
+      "unsafeFoods": "Do not offer an unfamiliar food until its suitability for this bird species is verified.",
+      "housing": "Provide a secure, enriched enclosure with suitable perches and space to move. Keep away from fumes.",
+      "scientificName": "Nymphicus hollandicus",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "BIRD",
+    "name": "Canary",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact bird species. Seed alone may not meet every species' needs.",
+      "unsafeFoods": "Do not offer an unfamiliar food until its suitability for this bird species is verified.",
+      "housing": "Provide a secure, enriched enclosure with suitable perches and space to move. Keep away from fumes.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "BIRD",
+    "name": "Zebra finch",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact bird species. Seed alone may not meet every species' needs.",
+      "unsafeFoods": "Do not offer an unfamiliar food until its suitability for this bird species is verified.",
+      "housing": "Provide a secure, enriched enclosure with suitable perches and space to move. Keep away from fumes.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "BIRD",
+    "name": "Lovebird",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact bird species. Seed alone may not meet every species' needs.",
+      "unsafeFoods": "Do not offer an unfamiliar food until its suitability for this bird species is verified.",
+      "housing": "Provide a secure, enriched enclosure with suitable perches and space to move. Keep away from fumes.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "BIRD",
+    "name": "Cockatoo",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact bird species. Seed alone may not meet every species' needs.",
+      "unsafeFoods": "Do not offer an unfamiliar food until its suitability for this bird species is verified.",
+      "housing": "Provide a secure, enriched enclosure with suitable perches and space to move. Keep away from fumes.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+      ],
+      "photo": null
+    }
+  },
+  {
+    "species": "BIRD",
+    "name": "African grey parrot",
+    "source": "Hand-written breed/species name; general species-care reference only",
+    "traits": {
+      "lifespan": null,
+      "size": null,
+      "temperament": "Individual animals vary; breed-specific temperament has not been verified in this starter entry.",
+      "diet": "Use food intended for the exact bird species. Seed alone may not meet every species' needs.",
+      "unsafeFoods": "Do not offer an unfamiliar food until its suitability for this bird species is verified.",
+      "housing": "Provide a secure, enriched enclosure with suitable perches and space to move. Keep away from fumes.",
+      "references": [
+        "https://www.rspca.org.uk/adviceandwelfare/pets/birds"
+      ],
+      "photo": null
+    }
+  }
+]
