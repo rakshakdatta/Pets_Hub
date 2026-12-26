@@ -1,133 +1,232 @@
-# Pets Hub — local pet care for India
+# Pets_Hub
 
-Next.js App Router + TypeScript + Tailwind frontend, **separate Node.js HTTP backend**, local MySQL Community Server with Prisma, Auth.js credentials sessions with bcrypt, node-cron reminder worker, Leaflet + OpenStreetMap/Overpass.
+A local pet-care organiser for everyday food, walks, health records and reminders. Add a pet to get an editable starter routine, then track what actually happened throughout the day.
 
-The original feature brief is in `docs/ORIGINAL-README.md`. Your later instructions take precedence: **device notifications replace email/Brevo**, the backend is a separate Node.js process, and nothing is hosted or deployed. No Redux, Redis, paid services, payment cards, Express or Spring Boot are used. Native Node.js and browser APIs avoid additional frameworks.
+Supports **dogs, cats, birds, fish, hamsters and rabbits**. India defaults include Asia/Kolkata time, DD-MM-YYYY dates, Indian breed choices and shopping links.
 
-## Run on this Windows computer
+The app runs on your computer. It uses no paid API, model, hosting service or payment-card integration. External data and maps are optional; profiles, routines, records and reminders use local MySQL storage.
 
-Node.js 22.18+ (or 24+) and MySQL Community Server 8.0/8.4 binaries are needed. The launcher detects the standard Windows MySQL installation. It creates a **separate project database**, not a Windows service, and does not change your existing MySQL installation or databases.
+## Features
 
-One-time setup, from PowerShell:
+| Area | What it does |
+| --- | --- |
+| Accounts | Register and sign in; registration signs you in immediately. Passwords require at least eight characters, including uppercase, lowercase, a digit and a special character. |
+| Pet profiles | Multiple pets, a breed or custom Other option, optional birth date, notes, allergies, vet and emergency contacts, and a personal profile photo. |
+| Breed library | 72 starter entries across six species, including Indian Pariah dogs and Indian domestic cats, with optional external imports. Unknown facts stay empty. |
+| Today | Selected pet's timeline, next activity, overdue care, food and water summary, and completion or skip actions. |
+| Automatic routines | Editable species-specific meal, water and activity slots. Dogs get walk/toilet-break slots; other animals get relevant play, habitat or enclosure checks. |
+| Daily food | Ordinary species-appropriate staple suggestions. Planned portions and actual consumption are recorded separately. |
+| Care planner | One-time or repeating care tasks and vet-confirmed vaccine records, with source references and due dates. |
+| Device reminders | A separate worker queues due tasks; browser/device notifications and a persistent inbox show them. |
+| Activity history | Record food, water, walks, weight, care and notes; review completed and skipped tasks. |
+| Food stock | Track packets, measured consumption, remaining stock and low-stock status. |
+| Health records | Vet visits, vaccination notes, private images or PDFs, and printable summaries. |
+| Nearby vets | Leaflet map, location on request, and city search when location permission is refused. |
+| Food finder and shopping | Optional community food labels, species-specific essentials, shopping search links and saved favourites. No checkout or affiliate tracking. |
+| Export | Owner-scoped JSON, CSV and calendar exports. |
+
+All eight original build stages are represented: setup and schema, login, profiles, breed pages, care and vaccines, the reminder worker, vet map, and food suggestions. The initial brief is preserved in [docs/ORIGINAL-README.md](docs/ORIGINAL-README.md); its unchecked boxes describe the initial plan, not current implementation status.
+
+## Stack and architecture
+
+| Part | Technology |
+| --- | --- |
+| Frontend | Next.js App Router, React, TypeScript, Tailwind CSS |
+| Backend | Separate Node.js HTTP server using Node's native HTTP API |
+| Authentication | Auth.js credentials sessions and bcrypt password hashing |
+| Database | MySQL Community Server and Prisma ORM |
+| Reminder process | Node.js and node-cron |
+| Map | Leaflet, OpenStreetMap tiles and Overpass |
+| Tests | Node's built-in test runner and assertions |
+
+```mermaid
+flowchart LR
+    Browser[Browser] --> Frontend[Next.js frontend :3000]
+    Frontend -->|Session and internal secret| Backend[Node.js API :4000]
+    Backend --> Prisma[Prisma]
+    Prisma --> DB[(Local MySQL :33318)]
+    Worker[Separate reminder worker] -->|Prisma: routines and reminder queue| DB
+    Backend -->|Cached optional lookups| Sources[External data APIs]
+    Browser -->|Map tiles when opened| OSM[OpenStreetMap]
+```
+
+Next.js renders the interface and manages the browser session. Business operations, ownership checks, uploads and external integrations run in the separate Node backend. The worker runs independently of web requests. API responses and request cooldowns are stored in MySQL; there is no Redis or Redux.
+
+## Local setup
+
+### Requirements
+
+- Node.js **22.18 or later in the 22.x line**, or **24 or later**, with npm.
+- MySQL Community Server **8.0 or 8.4** binaries. On Windows, the launcher detects standard installation folders; it does not need a new Windows service.
+- Git and access to this repository while it is private.
+
+The following commands work in Windows PowerShell. Install dependencies and set up the database once:
 
 ```powershell
-cd 'D:\Projects\Pet Hub'
+git clone https://github.com/rakshakdatta/Pets_Hub.git
+cd Pets_Hub
 npm ci
 npm run setup
 ```
 
-After setup, **one command starts database + backend + frontend + reminder worker**:
+For an existing checkout at `D:\Projects\Pet Hub`, run the last two commands from that directory instead of cloning again.
+
+Setup creates `.env`, generates local secrets, initialises a private MySQL data directory, creates a restricted database user, applies the checked-in migrations and seeds the breed library. It preserves existing accounts and pets when run again. There is no shared demo password; create an account in the app.
+
+### Start everything with one command
 
 ```powershell
 npm run local
 ```
 
-Open **http://127.0.0.1:3000**, register a local account and add a pet. Keep this exact hostname rather than switching to localhost: cookies and device permissions are origin-specific. Press **Ctrl+C** in the launcher terminal to stop the processes it started. Your data stays in `.local/mysql-data`.
+Open **[http://127.0.0.1:3000](http://127.0.0.1:3000)**. The command starts MySQL, the Node backend, the frontend and the reminder worker. Press **Ctrl+C** to stop the processes that launcher started. Data remains in `.local/mysql-data`.
 
-Individual commands, if desired (each needs its own terminal):
+Use `127.0.0.1` consistently: switching to `localhost` changes the origin used for cookies and notification permissions.
 
-| Process | Command | Address |
-|---|---|---|
-| MySQL database | `npm run db:start` | `127.0.0.1:33318` |
-| Node.js backend | `npm run backend` | `http://127.0.0.1:4000` |
-| Next.js frontend | `npm run dev` | `http://127.0.0.1:3000` |
-| Reminder worker | `npm run worker` | Local background queue, no HTTP port |
+### Start processes separately
 
-For the production frontend, run `npm run build`, then `npm start` instead of `npm run dev`. Database, backend and worker are still separate local processes. This is a local build, not a deployment.
+Run each command in its own terminal, from the project root:
 
-`npm run setup` creates ignored `.env` secrets, initializes a private MySQL data directory, creates a restricted database account, applies migrations and seeds 72 starter entries across six species, including Indian Pariah dogs and Indian domestic cats. It stops its MySQL process after setup. Re-running setup preserves existing accounts and pets.
+| Process | Command | Default address |
+| --- | --- | --- |
+| Database | `npm run db:start` | `127.0.0.1:33318` |
+| Backend | `npm run backend` | `http://127.0.0.1:4000` |
+| Frontend | `npm run dev` | `http://127.0.0.1:3000` |
+| Reminders | `npm run worker` | No HTTP port |
 
-If auto-detection fails, set `MYSQL_BIN` in `.env` to the directory containing `mysqld.exe`, `mysql.exe` and `mysqladmin.exe`. Set `MYSQL_PORT` **before initial setup** if 33318 is occupied. Changing an initialized managed database's port also requires updating `.local/admin.cnf` and `DATABASE_URL`.
+For a local production frontend build, run `npm run build`, then use `npm start` instead of `npm run dev`. Keep the database, backend and worker running separately. No hosting or deployment is needed.
 
-## API keys and cost
+### Environment configuration
 
-No key is needed to use local profiles, tasks, device reminders, seed references, Dog CEO, GBIF, Open Pet Food Facts or Overpass. No email key is used.
+All settings are listed in [.env.example](.env.example). Keep actual values in the ignored `.env` file.
 
-`DOG_API_KEY` and `CAT_API_KEY` are optional keys from the providers' **free** plans. Leave blank to try anonymous access; their breed endpoints may return 401/403 without a key. The app does not subscribe, charge, upgrade, add a card or call paid/pro endpoints. If a provider's free terms change or it asks for a payment card, leave that integration off and keep using local data. Populate keys only in `.env`, then restart backend. Set a contact address in `API_USER_AGENT` for courteous source requests.
+| Setting | Purpose |
+| --- | --- |
+| `DATABASE_URL` | MySQL connection; generated for the managed local database by setup. |
+| `AUTH_SECRET` | Auth.js session secret; generated by setup. |
+| `API_INTERNAL_SECRET` | Private frontend-to-backend secret; generated by setup. |
+| `AUTH_URL`, `BACKEND_URL` | Local frontend and backend addresses. |
+| `MYSQL_BIN` | MySQL binaries directory if automatic detection fails. |
+| `MYSQL_PORT` | Managed database port; defaults to `33318`. |
+| `DOG_API_KEY`, `CAT_API_KEY` | Optional free-plan breed import keys. |
+| `API_USER_AGENT` | Identifying request header; replace `YOUR_EMAIL` with your contact address. |
+| `OVERPASS_URL` | Overpass server used for vet and city searches. |
+| `NEXT_PUBLIC_OSM_TILE_URL` | Map tile source; changing it requires rebuilding the frontend. |
+| `ALLOW_INTEGRATION_TESTS` | Leave `false` for the normal app database. |
 
-Imports are explicit buttons in the breed library. API data is validated and saved in MySQL: breeds/photos for 30 days, GBIF taxonomy for 90 days, food labels for seven days, nearby vets for one day and city lookup for 30 days. Failed requests preserve saved responses. There is no API call on every breed page load. APIs and maps require internet; core local features do not.
+Set `MYSQL_PORT` before the first setup if the default port is occupied. Changing an already initialised managed database's port also requires updating its ignored client configuration and `DATABASE_URL`.
 
-## Device notifications
+To use an existing MySQL instance, set `LOCAL_MYSQL_MANAGED=false` and your own `DATABASE_URL`. Create the database and restricted user yourself, set both secrets, then run `npm run db:generate`, `npm run db:migrate` and `npm run db:seed`. In this mode the launcher uses your existing database without starting or stopping its service.
 
-Open **Notifications → Enable device alerts** and accept the browser permission. It is never requested automatically. Enable separately on each device/browser origin. Windows notifications must also be allowed for the browser; Focus Assist can suppress toasts.
+## Using the app
 
-The separate `npm run worker` process checks every minute and catches up immediately at startup. A task due today in **Asia/Kolkata** or overdue is eligible if incomplete and not already queued. Vaccine tasks also require vet confirmation. A database unique key on `care_task_id` prevents duplicate queue records, even with concurrent/restarted workers.
+1. Register an account and add your pet, choosing a breed or Other.
+2. Open Today to see its prepared routine. Use **Edit routine** to change meal slots, walk times or other activities.
+3. Use **Add photo** under the pet picture, or upload a photo from its profile. JPEG, PNG and WebP photos up to 2 MB are supported.
+4. Enter measured food or water amounts only when you have an appropriate product-label or vet reference. Unknown amounts stay empty.
+5. Mark activities done or skipped. Record actual consumption to update history and, when selected, food stock.
+6. Enable device alerts from Notifications. Permission is requested only after that action.
+7. Open Nearby vets when needed. Choose **Use my location** or search for an Indian city.
 
-An authenticated tab polls every 30 seconds only when device alerts are enabled. The Node backend atomically claims notifications before returning them, so two tabs cannot display the same occurrence twice. Each toast links to its pet. Reminders remain in the persistent, owner-scoped inbox until marked read; completion marks the reminder read too.
+## Routines and reminders
 
-**Limits:** the laptop, database and worker must run to queue reminders. A permitted app tab must remain open (it may be minimized) to show device alerts. There is no push server, service-worker push subscription or background notification after the browser fully closes. Browser throttling may delay polling. Delivery is **at most once**, not guaranteed exactly once: a crash after a claim or OS suppression can hide a toast; use the persistent inbox as the source of truth. No email is sent.
+Starter routines use species-specific templates rather than an external model. Dogs have walk/toilet breaks and play; cats have litter checks and play; birds have enclosure and enrichment checks; fish have feeding and aquarium checks; hamsters have evening activities; rabbits have hay, water and enclosure checks.
 
-## Features and medical gaps
+Clock times are editable planning defaults. The app does not prescribe walking duration, calories, food grams or drinking-water millilitres. Breed and profile information provide context; they do not establish a medical or nutritional prescription. Water checks remind owners to maintain access, not limit drinking.
 
-- Create, read, edit and delete your own pets, including unknown birth dates/breeds and personal notes. Species is fixed after creation so species-specific care records cannot become misleading.
-- Browse/search six-species starter care, import dog/cat breed metadata, fetch an explicitly labelled Labrador photo from Dog CEO and verify bird/fish scientific names in GBIF. Missing lifespan/size facts stay empty rather than guessed. Local care text is a conservative general reference, not individualized medical advice.
-- Add/edit/delete everyday care and vaccine records, core/optional classification, due dates, source references and optional repeating intervals. Completing a repeated task creates one next occurrence, preserving the original cadence and skipping missed intervals. Repeated completion submissions are idempotent.
-- New dog/cat profiles include the README's core vaccine reference entries plus risk-dependent discussion entries. Rabbit profiles include a local-vet availability review. No routine schedule is supplied for hamsters, birds or fish. These entries start **without dates or intervals**.
-- Every vaccine record says **Confirm with your vet**. Dates/intervals require an explicit vet-confirmed checkbox and a recorded source. The app supplies **no vaccine ages, doses or intervals**. WSAVA classification can depend on geography, age and risk; review it with your India-based vet, especially leptospirosis and FeLV. The README's core list is a starting reference, not a complete clinical plan.
-- Nearby vets: location is requested only on the vet map and only on button press. If refused, use city search. A small local city list avoids unnecessary API calls; other exact Indian city names are resolved via Overpass. Searches use a bounded 5 km radius; the map never auto-searches as you pan.
-- Food suggestions provide species-specific shopping categories, non-affiliate India shopping search links and optional community product labels. No prices, nutritional scoring, therapeutic diets or portion sizes are fabricated. Check species/life-stage labels and current INR prices yourself.
+Routine creation is serialised per pet, preserving customised plans and history. First activation moves already-passed slots to tomorrow to avoid retroactive alerts. The worker maintains each new day's tasks and respects paused routines. More detail is in [docs/AUTOMATIC-ROUTINES.md](docs/AUTOMATIC-ROUTINES.md).
 
-### Values for you to verify
+The separate worker checks immediately at startup and then every minute. It selects incomplete tasks whose India date and optional time are due. Vaccine reminders also require vet confirmation. A unique reminder record per task and an atomic database insert prevent duplicate queue entries across worker restarts.
 
-1. For each vaccine: applicable product, core/risk-dependent classification for your location, initial age, doses, intervals, due dates and any required documentation. Enter only the dates/intervals/source your vet confirms; there is no dose calculator.
-2. Rabbit vaccine availability and suitability in your area.
-3. Species/breed-specific lifespan and size entries not yet provided by verified imported data.
-4. Individual diet, housing and food suitability. The starter library is intentionally small; it is not a veterinary-reviewed encyclopedia.
-5. Clinic location, opening hours, phone and availability before travel.
+An authenticated tab polls every 30 seconds when device alerts are enabled. The backend atomically claims an alert before returning it, preventing two tabs from claiming the same task. The persistent inbox remains available if a toast is missed.
 
-## OpenStreetMap usage
+**Notification limits:** the computer, database and worker must run to queue reminders, and a permitted app tab must remain open to show device alerts. A minimised tab can work, but browser throttling, Windows settings or Focus Assist may delay or suppress a toast. There is no notification after the browser fully closes. Delivery uses an at-most-once claim: a crash after claiming can lose the toast. No email is sent.
 
-Overpass receives only manual, bounded searches, with an identifying User-Agent, a persistent global five-second cooldown, response caching and no bulk scraping or automatic retries. No third-party geocoder was added. Tiles load only while a user views the map, directly from the documented HTTPS URL; browser cache headers and the normal Referer are retained. Visible attribution and a map-issue link are present. No tile prefetch, offline download or tile cache bypass exists. `OVERPASS_URL` and `NEXT_PUBLIC_OSM_TILE_URL` allow changing providers without source edits (rebuild frontend for a changed public tile URL).
+## Optional external data
 
-Policies: [OSM tiles](https://operations.osmfoundation.org/policies/tiles/), [Overpass shared resources](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html). Data is © OpenStreetMap contributors, ODbL; service availability and clinic coverage are not guaranteed.
+No API key is needed for the core app. Optional Dog API and Cat API keys belong in `.env`; authenticated imports require your own free-plan access. Anonymous breed requests returned HTTP 403 during development, and imports with personal keys have not been verified. If a provider requires payment or a card, leave that integration disabled.
 
-## Verification commands
+| Source | Use | MySQL cache |
+| --- | --- | --- |
+| The Dog API / The Cat API | Optional breed metadata | 30 days |
+| Dog CEO | Reference dog image | 30 days |
+| GBIF | Scientific-name taxonomy lookup | 90 days |
+| Open Pet Food Facts | Community product labels | 7 days |
+| Overpass | Nearby vets / exact city lookup | 1 day / 30 days |
+
+Imports and searches are explicit actions, with validated responses and cached successful results. Missing response fields stay empty. External services require internet and may be unavailable; saved data and the local starter library remain usable.
+
+Map location permission is requested only on the vet page after a button press. Searches are bounded, with persistent cooldowns and no automatic search on map movement. OpenStreetMap tiles retain attribution, normal browser caching and Referer headers. There is no tile prefetch or offline tile download. See the [OSM tile policy](https://operations.osmfoundation.org/policies/tiles/) and [Overpass shared-resource guidance](https://dev.overpass-api.de/overpass-doc/en/preface/commons.html).
+
+Official API contracts and care references are recorded in [docs/SOURCES.md](docs/SOURCES.md).
+
+## Data and security
+
+- Passwords use bcrypt with cost 12; sessions use Auth.js encrypted HttpOnly cookies. bcrypt's 72-byte password limit is enforced.
+- The Node API verifies the session and checks ownership for pets, tasks, stock, records, attachments and exports. A pet ID alone does not grant access.
+- Inputs are validated on the server. Requests use origin checks, server-action protections and a private internal API secret. Basic authentication throttling persists in MySQL.
+- Profile photos and record attachments are stored privately in MySQL. Upload signatures, supported types and sizes are checked; PDFs are served as attachments.
+- `.env`, `.local`, logs, installed dependencies and build output are ignored by Git. `.env.example`, migrations, seed data and the dependency lockfile are included.
+- JSON exports exclude password hashes and secrets. CSV exports escape spreadsheet formulas.
+
+Core relationships are `User -> Pet -> CareTask`, with a unique reminder log per task. Pets also own activity logs, food stock, health records, assets and favourite products. Shared breed references and API caches are separate from owner data. See [prisma/schema.prisma](prisma/schema.prisma) and [prisma/migrations](prisma/migrations).
+
+Birth and due dates use MySQL `DATE`; eligibility is evaluated in **Asia/Kolkata**, independently of the computer's timezone. Completion timestamps represent actual events. Task completion, activity creation and the next repeating occurrence are transactional and idempotent.
+
+Do not delete `.local/mysql-data` to reset code: it contains your pets and accounts. Keep database backups and `.local/admin.cnf` private. JSON export is useful for inspection and portability, but automatic restore is not implemented; use MySQL backups for database recovery.
+
+## Verification
+
+Run from the project root:
 
 ```powershell
 npm test
 npm run typecheck
 npm run build
-npm run worker:preview
 ```
 
-Tests cover leap/invalid dates, midnight in India, recurrence cadence and validation, plus reminder inclusion/exclusion. Database integration tests also cover ownership, breed/species matching, unconfirmed vaccine rejection, concurrent queueing/claiming and idempotent recurrence. They require an **isolated database ending in `_test`**, its own `.env` and `ALLOW_INTEGRATION_TESTS=true`; never point them at your real pet database.
+Unit tests cover dates, leap years, India timezone boundaries, recurrence, reminder selection, input validation, portions, stock and routine templates.
+
+Database integration and HTTP tests require a **separate test checkout/environment and a disposable database whose name ends in `_test`**, with `ALLOW_INTEGRATION_TESTS=true`. Apply migrations and seed that test database first. Never point these commands at your real pet database:
 
 ```powershell
 npm run test:integration
-# With test database + backend + frontend already running:
+# Start the test backend and frontend before this command:
 npm run test:http
 ```
 
-The HTTP smoke test creates temporary users, signs in through real Auth.js endpoints, checks 10 signed-in pages, cross-owner API rejection and CSRF origin rejection, then deletes its temporary users.
+Integration coverage includes ownership, concurrent reminder queueing and claiming, idempotent task completion, routines, stock deductions and uploads. HTTP checks exercise real Auth.js login, 18 signed-in pages, owner isolation, origin rejection and exports. `npm run worker:preview` previews reminder selection against the configured database.
 
-## How to explain this in an interview
+## Limits and values to verify
 
-**Four local processes.** Next.js renders the UI and handles the Auth.js browser session. A native Node HTTP API owns database operations and integrations. MySQL persists relational data and cached JSON. A separate node-cron worker queues due reminders even when no request is being served.
+- Vaccine ages, doses, intervals and automatic clinical schedules are deliberately absent. Confirm local applicability, classification, dates and sources with a vet before enabling vaccine reminders.
+- Exact food portions, water quantities, exercise duration and medical diets require an appropriate label or individual vet plan. Starter times and general food categories do not replace that plan.
+- Breed traits not supplied by verified data remain unknown. The starter library is a general reference, not a complete veterinary encyclopedia.
+- Check clinic details, hours and availability before travelling. Community map and product data can be incomplete.
+- Native notification appearance depends on permission and OS settings; fully closed-browser/background push is not implemented.
+- Password reset, email verification, checkout, automatic export restore and veterinary review of all content are not implemented.
+- The launcher has been exercised on Windows. This is personal local software, not a hardened hosted multi-tenant service.
 
-**Authentication and authorization differ.** The Node API verifies passwords with bcrypt (cost 12); Auth.js then issues an encrypted HttpOnly session cookie. Next.js forwards that cookie and a private internal secret to the loopback-only Node API. The API independently verifies the session and checks the user against MySQL. Every pet/task operation includes its owner in the query. IDs alone never grant access. Native browser requests cannot call private backend routes without the server-only internal secret; mutating Next.js proxy routes also check Origin, and server actions receive Next.js's CSRF protections. There is persistent basic login throttling and no CORS exposure.
+## Project layout
 
-**Dates are calendar dates.** Birth/due dates use MySQL DATE and UTC-midnight JavaScript representations. Eligibility compares against the current date in Asia/Kolkata, not the host computer's timezone. UI dates are DD-MM-YYYY. Completion is a timestamp; creating the next repeated occurrence and marking the old one complete happen in a transaction, with a unique predecessor constraint as a second safeguard.
+```text
+src/app/             Pages, layouts, server actions and frontend API handlers
+src/components/      Shared interface, map, notification and upload components
+src/lib/             Validation, ownership, routines, dates and database operations
+scripts/backend.ts   Separate Node HTTP backend
+scripts/worker.ts    Separate reminder and routine worker
+scripts/local.mjs    Local setup and process launcher
+prisma/              Schema, SQL migrations and seed entry point
+data/                Species starter data
+tests/               Unit, database integration and HTTP checks
+docs/                Original brief, sources and feature notes
+.env.example         Configuration template without secrets
+```
 
-**Notifications use a durable outbox.** The worker queues eligible tasks once using an atomic INSERT-SELECT and a unique task ID. Browser delivery uses an atomic conditional update. This deliberately trades guaranteed toast delivery for preventing duplicate occurrences. The persistent inbox provides recovery from browser/OS delivery gaps.
+## Explaining the project in an interview
 
-**Prisma owns schema history.** The checked-in initial SQL migration creates users, breeds, pets, care_tasks, reminder_log, api_cache and rate_buckets. Pet/task relationships cascade on deletion. Seed upserts are repeatable and do not create shared demo passwords. MySQL also provides persistent API caches and cooldowns, so no Redis is needed.
+The main design choice is separating responsibilities: Next.js handles presentation and sessions, the Node API owns application operations, MySQL stores both relational data and durable queues, and a separate worker processes scheduled work.
 
-**External services are optional.** The core uses hand-written seed data. Explicit imports normalize documented fields and preserve unknowns. Cached successful responses and a stale-data fallback protect the app from network outages. No diagnosis, prescriptions, paid API calls, affiliate links, hosting or deployment are implemented.
+Authentication establishes who is signed in; ownership checks decide which pet records that person can access. Database constraints and transactions handle repeated submissions and concurrent workers. Calendar dates use an explicit India timezone so reminders do not depend on the host timezone. External services are optional and cached so the core app remains useful without them.
 
-## Maintenance and data
-
-Keep `.env` and `.local/admin.cnf` private; never commit them. `.local` also contains database files and must not be deleted to reset code. The app database account has privileges only on its own database. Back up with MySQL `mysqldump` using a private client option file; restore into a separate database to verify a backup. Protect local data with your Windows user account and disk encryption. This is personal local software, not a hardened multi-tenant hosted service. Password reset, email verification, mobile/background push and veterinary sign-off of content are not included.
-
-To use an already configured MySQL instance instead of the managed folder, set `LOCAL_MYSQL_MANAGED=false` and your own `DATABASE_URL` in `.env`. Create its database/user yourself, generate `AUTH_SECRET` and `API_INTERNAL_SECRET`, then run `npm run db:generate`, `npm run db:migrate`, `npm run db:seed`. In that mode `npm run local` starts the three app processes and uses your existing database; it does not start or stop your MySQL service.
-
-
-## Latest requested changes
-
-See [Daily care update](docs/DAILY-CARE-UPDATE.md) for the new 8+ character password rules, automatic signup/login, 72 breed choices and Other, breed-aware icons, daily staple food and timed water/meal planning, and species-specific shopping categories. Timed tasks wait until their HH:mm time in Asia/Kolkata; the start-of-day rule applies only when no time is set.
-
-
-
-## Daily organizer
-
-The home page is now Today. See [Organizer update](docs/ORGANIZER-UPDATE.md) for activity logs, measured food-stock deductions, richer profiles, private attachments, printable summaries, exports and pet-aware shopping. Existing completion history is preserved; new activity logs begin with actions recorded after this update.
-
+Useful trade-offs to discuss are using MySQL instead of adding Redis, selecting deterministic editable routines instead of a model, keeping medical quantities unknown, and choosing duplicate prevention plus a persistent inbox over claiming guaranteed device-notification delivery.
