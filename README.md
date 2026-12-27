@@ -13,6 +13,7 @@
 
 <p align="center">
   <a href="#features">Features</a> ·
+  <a href="#screenshots">Screenshots</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#testing">Testing</a> ·
@@ -23,9 +24,9 @@ Pets Hub is a local pet-care organiser for profiles, daily routines, health reco
 
 Built for **dogs, cats, birds, fish, hamsters and rabbits**, with India defaults including Asia/Kolkata time, DD-MM-YYYY dates, Indian breed choices and shopping links.
 
-![Pets Hub welcome screen](docs/screenshots/welcome.jpg)
+![Pets Hub Today dashboard](docs/screenshots/today.jpg)
 
-*The application's local welcome screen.*
+*Today's care plan, shown with fictional demo data.*
 
 ## Features
 
@@ -40,6 +41,14 @@ Built for **dogs, cats, birds, fish, hamsters and rabbits**, with India defaults
 | **Breed library** | Browse 72 starter entries, including Indian Pariah dogs and Indian domestic cats. |
 | **Nearby vets** | Search an OpenStreetMap view using requested location access or an Indian city name. |
 | **Shopping and exports** | Explore species-specific product search links, save favourites, and export your own records. |
+
+## Screenshots
+
+The three screenshots use a separate demo account with fictional pets; no personal pet records are shown.
+
+| Pet profiles | Prepared daily routine |
+| --- | --- |
+| [![Pet profiles](docs/screenshots/pets.jpg)](docs/screenshots/pets.jpg) | [![Daily routine](docs/screenshots/daily-routine.jpg)](docs/screenshots/daily-routine.jpg) |
 
 ## A day with Pets Hub
 
